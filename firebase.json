@@ -1,0 +1,27 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "DEPLOYMENT_GUIDE.md",
+      "**/.*",
+      "**/node_modules/**",
+      "**/portfolio-react/**",
+      "**/.git/**",
+      "**/build/**",
+      "**/dist/**",
+      "**/*.log",
+      "**/*.tmp",
+      "**/package.json",
+      "**/tsconfig.json"
+    ],
+    "cleanUrls": true,
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
